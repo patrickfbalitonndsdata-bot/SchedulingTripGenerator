@@ -233,6 +233,12 @@
     border-color: rgba(234, 88, 12, 0.35) !important;
   }
 
+  [data-holiday-theme="halloween"] main input:not([type="checkbox"]):not(.bg-slate-950):not(.bg-slate-900):not(.text-white):not(.text-amber-300),
+  [data-holiday-theme="halloween"] main select:not(.bg-slate-950):not(.bg-slate-900):not(.text-white),
+  [data-holiday-theme="halloween"] main textarea:not(.bg-slate-950):not(.bg-slate-900):not(.text-white) {
+    color: #140724 !important;
+  }
+
   [data-holiday-theme="halloween"] main input:focus,
   [data-holiday-theme="halloween"] main select:focus,
   [data-holiday-theme="halloween"] main textarea:focus {
@@ -296,6 +302,12 @@
     border-color: rgba(22, 163, 74, 0.35) !important;
   }
 
+  [data-holiday-theme="christmas"] main input:not([type="checkbox"]):not(.bg-slate-950):not(.bg-slate-900):not(.text-white):not(.text-amber-300),
+  [data-holiday-theme="christmas"] main select:not(.bg-slate-950):not(.bg-slate-900):not(.text-white),
+  [data-holiday-theme="christmas"] main textarea:not(.bg-slate-950):not(.bg-slate-900):not(.text-white) {
+    color: #052318 !important;
+  }
+
   [data-holiday-theme="christmas"] main input:focus,
   [data-holiday-theme="christmas"] main select:focus,
   [data-holiday-theme="christmas"] main textarea:focus {
@@ -357,6 +369,12 @@
   [data-holiday-theme="new_year"] main select,
   [data-holiday-theme="new_year"] main textarea {
     border-color: rgba(99, 102, 241, 0.35) !important;
+  }
+
+  [data-holiday-theme="new_year"] main input:not([type="checkbox"]):not(.bg-slate-950):not(.bg-slate-900):not(.text-white):not(.text-amber-300),
+  [data-holiday-theme="new_year"] main select:not(.bg-slate-950):not(.bg-slate-900):not(.text-white),
+  [data-holiday-theme="new_year"] main textarea:not(.bg-slate-950):not(.bg-slate-900):not(.text-white) {
+    color: #020617 !important;
   }
 
   [data-holiday-theme="new_year"] main input:focus,
