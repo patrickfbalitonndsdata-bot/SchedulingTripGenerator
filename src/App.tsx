@@ -556,6 +556,7 @@ export default function App() {
             isOpen={!!pendingMultipleProject}
             report={pendingMultipleProject?.newReport || null}
             mode={pendingMultipleProject?.mode || 'replace'}
+            activeHolidayTheme={activeHolidayTheme}
             onConfirm={handleConfirmMultipleProjectEquipment}
             onCancel={handleCancelMultipleProjectEquipment}
           />
