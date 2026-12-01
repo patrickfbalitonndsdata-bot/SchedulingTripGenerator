@@ -681,7 +681,7 @@ export const UploadZone: React.FC<UploadZoneProps> = ({
               </div>
 
               <div className="flex flex-wrap items-center justify-center gap-2 pt-1 text-xs text-slate-400">
-                <span className="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 rounded-md font-mono text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">.KMZ File</span>
+                <span className="px-2.5 py-1 bg-slate-100 rounded-md font-mono text-slate-700 border border-slate-200">.KMZ File</span>
                 <button
                   type="button"
                   onClick={(e) => { e.stopPropagation(); handleStageSample(false); }}
